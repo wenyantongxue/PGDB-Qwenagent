@@ -1,0 +1,13 @@
+# PostgreSQL Agent with MCP Dependencies
+
+# Core MCP and Database
+fastmcp>=2.11.0
+mcp>=1.12.3
+psycopg2-binary>=2.9.10
+
+# Qwen Agent for AI capabilities
+qwen-agent>=0.0.29
+
+# Additional utilities
+python-dateutil>=2.9.0
+python-dotenv>=1.0.0
